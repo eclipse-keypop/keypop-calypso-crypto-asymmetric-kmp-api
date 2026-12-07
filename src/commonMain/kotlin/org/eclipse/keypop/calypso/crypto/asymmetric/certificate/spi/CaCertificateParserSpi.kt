@@ -21,12 +21,12 @@ import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.CertificateValid
  */
 public interface CaCertificateParserSpi {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Get Certificate
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_CaCertificateParserSpi_getCertificateType)
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * `certificateType`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#prop_CaCertificateParserSpi_certificateType)
    *
    * @since 0.3.0
    */
-  public fun getCertificateType(): Byte
+  public val certificateType: Byte
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Parse

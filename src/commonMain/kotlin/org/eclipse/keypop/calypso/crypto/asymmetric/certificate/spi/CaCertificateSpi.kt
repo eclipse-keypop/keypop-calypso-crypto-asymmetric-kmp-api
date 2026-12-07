@@ -22,12 +22,12 @@ import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.CertificateValid
  */
 public interface CaCertificateSpi {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Get Issuer Public Key
-   * Reference](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_CaCertificateSpi_getIssuerPublicKeyReference)
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * `issuerPublicKeyReference`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#prop_CaCertificateSpi_issuerPublicKeyReference)
    *
    * @since 0.3.0
    */
-  public fun getIssuerPublicKeyReference(): ByteArray
+  public val issuerPublicKeyReference: ByteArray
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Check Certificate And Get

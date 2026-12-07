@@ -22,28 +22,28 @@ import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.CertificateValid
  */
 public interface CardCertificateSpi {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Get Issuer Public Key
-   * Reference](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_CardCertificateSpi_getIssuerPublicKeyReference)
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * `issuerPublicKeyReference`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#prop_CardCertificateSpi_issuerPublicKeyReference)
    *
    * @since 0.3.0
    */
-  public fun getIssuerPublicKeyReference(): ByteArray
+  public val issuerPublicKeyReference: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Get Card
-   * AID](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_CardCertificateSpi_getCardAid)
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * `cardAid`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#prop_CardCertificateSpi_cardAid)
    *
    * @since 0.3.0
    */
-  public fun getCardAid(): ByteArray
+  public val cardAid: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Get Card Serial
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_CardCertificateSpi_getCardSerialNumber)
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * `cardSerialNumber`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#prop_CardCertificateSpi_cardSerialNumber)
    *
    * @since 0.3.0
    */
-  public fun getCardSerialNumber(): ByteArray
+  public val cardSerialNumber: ByteArray
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Check Certificate And Get
