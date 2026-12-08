@@ -18,6 +18,11 @@ package org.eclipse.keypop.calypso.crypto.asymmetric
  * @since 0.3.0
  */
 public object AsymmetricCryptoApiProperties {
-  /** @since 0.3.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_AsymmetricCryptoApiProperties)
+   *
+   * @since 0.3.0
+   */
   public const val VERSION: String = "0.3"
 }
