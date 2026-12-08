@@ -19,56 +19,64 @@ package org.eclipse.keypop.calypso.crypto.asymmetric.certificate.spi
  */
 public data class CaCertificateContent(
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `subjectPublicKeyInfo`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val subjectPublicKeyInfo: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `publicKeyReference`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val publicKeyReference: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `startDate`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val startDate: Long,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `endDate`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val endDate: Long,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `isAidTruncated`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val isAidTruncated: Boolean,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `aid`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val aid: ByteArray?,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `isCaCertificatesAuthenticationAllowed`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0
      */
     val isCaCertificatesAuthenticationAllowed: Boolean,
     /**
-     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+     * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Content,
+     * row
      * `isCardCertificatesAuthenticationAllowed`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CaCertificateContent)
      *
      * @since 0.3.0

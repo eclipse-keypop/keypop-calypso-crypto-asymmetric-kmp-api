@@ -19,7 +19,8 @@ package org.eclipse.keypop.calypso.crypto.asymmetric
  */
 public object AsymmetricCryptoApiProperties {
   /**
-   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3,
+   * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Asymmetric Crypto API
+   * Properties, row
    * `VERSION`](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_AsymmetricCryptoApiProperties)
    *
    * @since 0.3.0
