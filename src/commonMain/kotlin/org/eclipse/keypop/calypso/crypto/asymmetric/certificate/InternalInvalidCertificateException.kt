@@ -14,11 +14,11 @@ package org.eclipse.keypop.calypso.crypto.asymmetric.certificate
 import kotlin.jvm.JvmOverloads
 
 /**
- * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Certificate
- * Validation](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_CertificateValidation)
+ * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Internal Invalid
+ * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_InternalInvalidCertificate)
  *
  * @since 0.3.0
  */
-public open class CertificateValidationException
+public open class InternalInvalidCertificateException
 @JvmOverloads
 constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

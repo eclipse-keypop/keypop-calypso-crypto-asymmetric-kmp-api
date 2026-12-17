@@ -14,11 +14,11 @@ package org.eclipse.keypop.calypso.crypto.asymmetric
 import kotlin.jvm.JvmOverloads
 
 /**
- * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Asymmetric
- * Crypto](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_AsymmetricCrypto)
+ * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Internal Asymmetric
+ * Crypto](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#type_InternalAsymmetricCrypto)
  *
  * @since 0.3.0
  */
-public open class AsymmetricCryptoException
+public open class InternalAsymmetricCryptoException
 @JvmOverloads
 constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

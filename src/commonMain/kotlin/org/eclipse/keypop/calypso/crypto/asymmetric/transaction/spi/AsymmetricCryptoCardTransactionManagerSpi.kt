@@ -11,7 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.asymmetric.transaction.spi
 
-import org.eclipse.keypop.calypso.crypto.asymmetric.AsymmetricCryptoException
+import org.eclipse.keypop.calypso.crypto.asymmetric.InternalAsymmetricCryptoException
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Asymmetric Crypto Card
@@ -25,28 +25,29 @@ public interface AsymmetricCryptoCardTransactionManagerSpi {
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Init Terminal PKI
    * Session](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_AsymmetricCryptoCardTransactionManagerSpi_initTerminalPkiSession)
    *
-   * @throws AsymmetricCryptoException
+   * @throws InternalAsymmetricCryptoException
    * @since 0.3.0
    */
-  @Throws(AsymmetricCryptoException::class)
+  @Throws(InternalAsymmetricCryptoException::class)
   public fun initTerminalPkiSession(cardPublicKey: ByteArray)
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Update Terminal PKI
    * Session](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_AsymmetricCryptoCardTransactionManagerSpi_updateTerminalPkiSession)
    *
-   * @throws AsymmetricCryptoException
+   * @throws InternalAsymmetricCryptoException
    * @since 0.3.0
    */
-  @Throws(AsymmetricCryptoException::class) public fun updateTerminalPkiSession(cardApdu: ByteArray)
+  @Throws(InternalAsymmetricCryptoException::class)
+  public fun updateTerminalPkiSession(cardApdu: ByteArray)
 
   /**
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Is Card PKI Session
    * Valid](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_AsymmetricCryptoCardTransactionManagerSpi_isCardPkiSessionValid)
    *
-   * @throws AsymmetricCryptoException
+   * @throws InternalAsymmetricCryptoException
    * @since 0.3.0
    */
-  @Throws(AsymmetricCryptoException::class)
+  @Throws(InternalAsymmetricCryptoException::class)
   public fun isCardPkiSessionValid(cardSessionSignature: ByteArray): Boolean
 }

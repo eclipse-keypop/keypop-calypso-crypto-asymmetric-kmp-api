@@ -11,7 +11,7 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.asymmetric.certificate.spi
 
-import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.CertificateValidationException
+import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.InternalInvalidCertificateException
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, CA Certificate Parser
@@ -32,9 +32,9 @@ public interface CaCertificateParserSpi {
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Parse
    * Certificate](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_CaCertificateParserSpi_parseCertificate)
    *
-   * @throws CertificateValidationException
+   * @throws InternalInvalidCertificateException
    * @since 0.3.0
    */
-  @Throws(CertificateValidationException::class)
+  @Throws(InternalInvalidCertificateException::class)
   public fun parseCertificate(cardOutputData: ByteArray): CaCertificateSpi
 }

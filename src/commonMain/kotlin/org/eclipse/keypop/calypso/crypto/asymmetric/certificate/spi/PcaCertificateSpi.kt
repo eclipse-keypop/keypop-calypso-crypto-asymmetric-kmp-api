@@ -11,8 +11,8 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.crypto.asymmetric.certificate.spi
 
-import org.eclipse.keypop.calypso.crypto.asymmetric.AsymmetricCryptoException
-import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.CertificateValidationException
+import org.eclipse.keypop.calypso.crypto.asymmetric.InternalAsymmetricCryptoException
+import org.eclipse.keypop.calypso.crypto.asymmetric.certificate.InternalInvalidCertificateException
 
 /**
  * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, PCA Certificate
@@ -25,10 +25,10 @@ public interface PcaCertificateSpi {
    * [Normative definition -- Terminal Calypso Crypto Asymmetric API 0.3, Check Certificate And Get
    * Content](https://docs.terminal-api.calypsonet.org/calypso-crypto-asymmetric/latest-0.3/#op_PcaCertificateSpi_checkCertificateAndGetContent)
    *
-   * @throws AsymmetricCryptoException
-   * @throws CertificateValidationException
+   * @throws InternalAsymmetricCryptoException
+   * @throws InternalInvalidCertificateException
    * @since 0.3.0
    */
-  @Throws(AsymmetricCryptoException::class, CertificateValidationException::class)
+  @Throws(InternalAsymmetricCryptoException::class, InternalInvalidCertificateException::class)
   public fun checkCertificateAndGetContent(): CaCertificateContent
 }
